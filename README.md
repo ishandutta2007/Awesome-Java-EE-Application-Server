@@ -68,43 +68,43 @@ The global Java EE / Jakarta EE application server and enterprise Java runtime m
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Quarkus (`quarkusio/quarkus`)](https://github.com/quarkusio/quarkus)** [![GitHub stars](https://img.shields.io/github/stars/quarkusio/quarkus?style=social&color=white)](https://github.com/quarkusio/quarkus/stargazers)  
+- **[Quarkus (`quarkusio/quarkus`)](https://github.com/quarkusio/quarkus)** [![GitHub_Stars](https://img.shields.io/github/stars/quarkusio/quarkus?style=social&color=white)](https://github.com/quarkusio/quarkus/stargazers)  
   Apache-2.0 Kubernetes-native Java stack tailored for GraalVM and HotSpot supporting Jakarta EE (CDI, JAX-RS, JPA) and MicroProfile APIs with ultra-low RAM and instant boot.
 
-- **[Eclipse Vert.x (`eclipse-vertx/vert.x`)](https://github.com/eclipse-vertx/vert.x)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-vertx/vert.x?style=social&color=white)](https://github.com/eclipse-vertx/vert.x/stargazers)  
+- **[Eclipse Vert.x (`eclipse-vertx/vert.x`)](https://github.com/eclipse-vertx/vert.x)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-vertx/vert.x?style=social&color=white)](https://github.com/eclipse-vertx/vert.x/stargazers)  
   EPL-2.0 / Apache-2.0 polyglot, event-driven, non-blocking application toolkit on the JVM for building high-concurrency reactive microservices and web APIs.
 
-- **[Apache Tomcat (`apache/tomcat`)](https://github.com/apache/tomcat)** [![GitHub stars](https://img.shields.io/github/stars/apache/tomcat?style=social&color=white)](https://github.com/apache/tomcat/stargazers)  
+- **[Apache Tomcat (`apache/tomcat`)](https://github.com/apache/tomcat)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/tomcat?style=social&color=white)](https://github.com/apache/tomcat/stargazers)  
   Apache-2.0 industry-standard open-source Jakarta Servlet, Jakarta Pages (JSP), and WebSocket container powering millions of Java web applications worldwide.
 
-- **[Micronaut (`micronaut-projects/micronaut-core`)](https://github.com/micronaut-projects/micronaut-core)** [![GitHub stars](https://img.shields.io/github/stars/micronaut-projects/micronaut-core?style=social&color=white)](https://github.com/micronaut-projects/micronaut-core/stargazers)  
+- **[Micronaut (`micronaut-projects/micronaut-core`)](https://github.com/micronaut-projects/micronaut-core)** [![GitHub_Stars](https://img.shields.io/github/stars/micronaut-projects/micronaut-core?style=social&color=white)](https://github.com/micronaut-projects/micronaut-core/stargazers)  
   Apache-2.0 modern JVM framework featuring compile-time dependency injection and Jakarta EE annotation compatibility without runtime reflection overhead.
 
-- **[Eclipse Jetty (`eclipse/jetty.project`)](https://github.com/eclipse/jetty.project)** [![GitHub stars](https://img.shields.io/github/stars/eclipse/jetty.project?style=social&color=white)](https://github.com/eclipse/jetty.project/stargazers)  
+- **[Eclipse Jetty (`eclipse/jetty.project`)](https://github.com/eclipse/jetty.project)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse/jetty.project?style=social&color=white)](https://github.com/eclipse/jetty.project/stargazers)  
   EPL-2.0 / Apache-2.0 lightweight, asynchronous HTTP/3, WebSocket, and Jakarta Servlet engine renowned for embeddability and high-throughput low-memory footprints.
 
-- **[Helidon (`helidon-io/helidon`)](https://github.com/helidon-io/helidon)** [![GitHub stars](https://img.shields.io/github/stars/helidon-io/helidon?style=social&color=white)](https://github.com/helidon-io/helidon/stargazers)  
+- **[Helidon (`helidon-io/helidon`)](https://github.com/helidon-io/helidon)** [![GitHub_Stars](https://img.shields.io/github/stars/helidon-io/helidon?style=social&color=white)](https://github.com/helidon-io/helidon/stargazers)  
   Apache-2.0 cloud-native Java microservices framework by Oracle implementing Eclipse MicroProfile and Jakarta EE Core Profile on virtual threads (Project Loom).
 
-- **[Undertow (`undertow-io/undertow`)](https://github.com/undertow-io/undertow)** [![GitHub stars](https://img.shields.io/github/stars/undertow-io/undertow?style=social&color=white)](https://github.com/undertow-io/undertow/stargazers)  
+- **[Undertow (`undertow-io/undertow`)](https://github.com/undertow-io/undertow)** [![GitHub_Stars](https://img.shields.io/github/stars/undertow-io/undertow?style=social&color=white)](https://github.com/undertow-io/undertow/stargazers)  
   Apache-2.0 flexible, performant non-blocking and blocking web server written in Java by Red Hat serving as the core HTTP/Servlet engine inside WildFly.
 
-- **[WildFly (`wildfly/wildfly`)](https://github.com/wildfly/wildfly)** [![GitHub stars](https://img.shields.io/github/stars/wildfly/wildfly?style=social&color=white)](https://github.com/wildfly/wildfly/stargazers)  
+- **[WildFly (`wildfly/wildfly`)](https://github.com/wildfly/wildfly)** [![GitHub_Stars](https://img.shields.io/github/stars/wildfly/wildfly?style=social&color=white)](https://github.com/wildfly/wildfly/stargazers)  
   Apache-2.0 flexible, lightweight, managed Jakarta EE and MicroProfile application server by Red Hat powered by the Undertow web server and modular classloading.
 
-- **[Open Liberty (`OpenLiberty/open-liberty`)](https://github.com/OpenLiberty/open-liberty)** [![GitHub stars](https://img.shields.io/github/stars/OpenLiberty/open-liberty?style=social&color=white)](https://github.com/OpenLiberty/open-liberty/stargazers)  
+- **[Open Liberty (`OpenLiberty/open-liberty`)](https://github.com/OpenLiberty/open-liberty)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenLiberty/open-liberty?style=social&color=white)](https://github.com/OpenLiberty/open-liberty/stargazers)  
   EPL-2.0 fast, cloud-native Java runtime by IBM implementing full Jakarta EE and Eclipse MicroProfile specifications with composable features and sub-second startup.
 
-- **[Payara Server Community (`payara/Payara`)](https://github.com/payara/Payara)** [![GitHub stars](https://img.shields.io/github/stars/payara/Payara?style=social&color=white)](https://github.com/payara/Payara/stargazers)  
+- **[Payara Server Community (`payara/Payara`)](https://github.com/payara/Payara)** [![GitHub_Stars](https://img.shields.io/github/stars/payara/Payara?style=social&color=white)](https://github.com/payara/Payara/stargazers)  
   CDDL / GPL-2.0+CE open-source Jakarta EE and MicroProfile application server forked from GlassFish featuring Hazelcast clustering, Payara Micro, and Docker/Kubernetes support.
 
-- **[Apache TomEE (`apache/tomee`)](https://github.com/apache/tomee)** [![GitHub stars](https://img.shields.io/github/stars/apache/tomee?style=social&color=white)](https://github.com/apache/tomee/stargazers)  
+- **[Apache TomEE (`apache/tomee`)](https://github.com/apache/tomee)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/tomee?style=social&color=white)](https://github.com/apache/tomee/stargazers)  
   Apache-2.0 all-Apache Jakarta EE Web Profile and MicroProfile enterprise server assembled directly on top of Apache Tomcat with OpenEJB, OpenJPA, and CXF.
 
-- **[Eclipse GlassFish (`eclipse-ee4j/glassfish`)](https://github.com/eclipse-ee4j/glassfish)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-ee4j/glassfish?style=social&color=white)](https://github.com/eclipse-ee4j/glassfish/stargazers)  
+- **[Eclipse GlassFish (`eclipse-ee4j/glassfish`)](https://github.com/eclipse-ee4j/glassfish)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-ee4j/glassfish?style=social&color=white)](https://github.com/eclipse-ee4j/glassfish/stargazers)  
   EPL-2.0 / GPL-2.0+CE official Jakarta EE reference implementation providing full-profile enterprise Java APIs, web admin console, and clustering.
 
-- **[Piranha Cloud (`piranhacloud/piranha`)](https://github.com/piranhacloud/piranha)** [![GitHub stars](https://img.shields.io/github/stars/piranhacloud/piranha?style=social&color=white)](https://github.com/piranhacloud/piranha/stargazers)  
+- **[Piranha Cloud (`piranhacloud/piranha`)](https://github.com/piranhacloud/piranha)** [![GitHub_Stars](https://img.shields.io/github/stars/piranhacloud/piranha?style=social&color=white)](https://github.com/piranhacloud/piranha/stargazers)  
   BSD-3-Clause modular, embeddable Jakarta EE and Servlet runtime engineered for fast cloud containers, serverless functions, and single-JAR deployments.
 
 
@@ -163,3 +163,12 @@ The global Java EE / Jakarta EE application server and enterprise Java runtime m
 Thank you for exploring this curated list! 🙏 If you found it useful, please consider giving it a ⭐ **Star**, **Forking** the repository, or **Sharing** it with your team.
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Sponsor-%E2%98%95%20Buy%20Me%20a%20Coffee-ff69b4?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Java-EE-Application-Server&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Java-EE-Application-Server_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Java-EE-Application-Server_growth.svg">
+  </picture>
+</a>
